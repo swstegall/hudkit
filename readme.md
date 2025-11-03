@@ -223,9 +223,9 @@ You'll need—
 
   On [Void][void], they are `gtk+3-devel` and `webkit2gtk-devel`.
 
-  On [Ubuntu][ubuntu], they are `libgtk-3-dev` and `libwebkit2gtk-4.0-devel`.
+  On [Ubuntu][ubuntu], they are `libgtk-3-dev` and `libwebkit2gtk-4.1-devel`.
 
-  On [Mint][mint], they are `libgtk-3-dev` and `libwebkit2gtk-4.0`.
+  On [Mint][mint], they are `libgtk-3-dev` and `libwebkit2gtk-4.1`.
 
   If you build on another distro, I'm interested in how it went.
 
